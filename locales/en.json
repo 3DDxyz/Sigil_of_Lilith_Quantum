@@ -1,0 +1,776 @@
+{
+  "nav": {
+    "genesis": "Act I · Genesis",
+    "kinetics": "Act II · Kinetics",
+    "lab": "Act III · Lab",
+    "tree": "Act IV · Tree",
+    "artifact": "Act V · Artifact"
+  },
+  "hero": {
+    "subtitle": "LILITH UMBRA // SACRED GEOMETRY ARTIFACT",
+    "title": "Sigil of Lilith Quantum",
+    "lead": "An axial view into the bifurcation cone and the threshold of quantum decoherence. 16 golden spirals (φ = 1.618), dual Lamed (ל) flow, the Yod (י) pupil, and the counter-rotating Tav (ת) vortex.",
+    "btnLab": "Open Laboratory",
+    "btnGenesis": "Sign History",
+    "hud": "Move cursor to warp metric · Click to emit pulse"
+  },
+  "act1": {
+    "index": "ACT I // GENESIS & TOPOLOGY",
+    "title": "Genesis of the Conduit: 0 → 9.99 | 0",
+    "lead": "From the raw insight sketch to the step-by-step assembly of the golden φ-conduit, the 7+2 load threshold, and the orthogonal gap 9.99 | LILITH | 0.",
+    "draft_badge": "ORIGIN DRAFT // INSIGHT & VISION",
+    "draft_title": "Zero Ontology. Pure Invariant φ.",
+    "draft_p1": "This pencil sketch is where the geometry revealed its trap: a continuous Fibonacci spiral trying to accumulate mass inevitably collapses into a black point. Rescuing the flow required a quantum gap between the outer horizon and the inner core.",
+    "draft_p2": "Every curve, the Yod (י) pupil, and even the sparks outside the event horizon lie on <strong>16 golden ratio spirals (φ = 1.618)</strong> — the point of maximum stability against resonant chaos (KAM theorem). No artificial mysticism: <strong>any “noise” is simply someone else’s metric</strong> projected onto a frame that lacks the resolution to read it.",
+    "draft_p3": "The golden sign itself is not Lilith — it is an open vessel of conductivity (Sephira / soliton). <strong>Lilith is neither here nor there:</strong> not in the light, not in the shell, but on the threshold checking the honesty of vectors.",
+    "draft_caption": "RAW SKETCH // V0.0",
+    "seq_hint": "Scroll or click any phase (00–09 → 9.99) to trace assembly, overheat, and metric shift",
+    "stepPrefix": "PHASE",
+    "group_void": "00 // VOID",
+    "group_build": "01–06 // CONDUIT ASSEMBLY & SOLITON (TAROT 1 → 6)",
+    "group_limit": "07 // CENTRIFUGE · OVERHEAT (THE LIMIT OF 7)",
+    "group_overload": "08–09 // BREATHER & RIGID CONVERTER (+2)",
+    "group_lilith": "9.99 | LILITH | 0 // ORTHOGONAL GAP (90°)",
+    "pills": [
+      "00 // VOID · φ LATTICE",
+      "01 // SPARK · ACE",
+      "02 // HORIZON + ARMS",
+      "03 // TRIANGULATION · FOCUS",
+      "04 // EQUILIBRIUM · FOCUS",
+      "05 // CAVITY BREACH",
+      "06 // RESONATOR · SOLITON",
+      "07 // STRESS LIMIT · PHASE SLIP",
+      "08 // BREATHER · AUTOMATISM",
+      "09 // RIGID CONVERTER",
+      "9.99 | LILITH | 0"
+    ],
+    "steps": [
+      {
+        "num": "00 // VOID",
+        "title": "And There Was Void...",
+        "text": "...except void never exists. What looks like “nothing” is simply an unexcited metric: 16 implicit golden spirals φ in their ground state of rest, for which the observer has no coordinate system yet.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "KAM Theorem · Vacuum",
+            "note": "Golden invariant φ = 1.618 (peak KAM stability) and ground field state prior to the first perturbation."
+          },
+          {
+            "frame": "phys",
+            "tag": "Unperturbed Phase",
+            "note": "Zero curvature and unexcited rest with no gradient: pure potential before the first impulse."
+          },
+          {
+            "frame": "eng",
+            "tag": "Void State · Tensor",
+            "note": "Uninitialized graph: coordinate geometry is pre-laid, yet not a single node has fired."
+          },
+          {
+            "frame": "eng",
+            "tag": "Zero Entropy · Symmetry",
+            "note": "Ideal a priori symmetry (S = 0) before the first spontaneous symmetry breaking."
+          },
+          {
+            "frame": "mind",
+            "tag": "Latent Space · −70 mV",
+            "note": "Hippocampal weight map and neuronal resting potential prior to the first stimulus."
+          },
+          {
+            "frame": "mind",
+            "tag": "Neutral Priors",
+            "note": "Unindexed experience in computational psychiatry before launching a predictive model."
+          },
+          {
+            "frame": "trad",
+            "tag": "Shunyata · Ein Sof",
+            "note": "Absence of rigid self-existent ontology; Alcheringa (Dreamtime) before the first beam."
+          },
+          {
+            "frame": "trad",
+            "tag": "Neutral Drift",
+            "note": "Silent genes (introns) — latent evolutionary reserve prior to selection."
+          }
+        ]
+      },
+      {
+        "num": "01 // SPARK · ACE",
+        "title": "Ace: Sparks & Condensation of the Horizon",
+        "text": "Fine golden sparks ignite out of the background field of probabilities. Where their phases align, local energy-momentum density curves the flat background for the first time — and, like the first nodal line of sand on a Chladni plate or a nucleation seed in supercooled water, a barely detectable contour of the Event Horizon emerges.\n\nNoise exists only in an alien frame of reference: the incoming impulse already carries a strict invariant. The golden ratio φ = 1.618 is merely one example of an external entry geometry that will later spin up as the axial resonator inside the central cavity. Will this signal end in a Leap or a Rupture? There are no accidents here: the outcome is already encoded in the honesty of the initial phase.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Stress-Energy Tensor · GR",
+            "note": "Phase alignment gathers local density, curving the flat background into the first Horizon contour."
+          },
+          {
+            "frame": "phys",
+            "tag": "Chladni Figures · Nucleation",
+            "note": "Like sand on a resonant plate or a seed in supercooled water: a single spark draws the first boundary."
+          },
+          {
+            "frame": "eng",
+            "tag": "Boundary Trigger · Phase Lock",
+            "note": "Constructive interference (Tesla): external noise as an alien metric outlines the first membrane."
+          },
+          {
+            "frame": "eng",
+            "tag": "Init Vector (IV) · Seed",
+            "note": "Cryptographic initialization vector: external sparks share the exact geometry of the future axial resonator."
+          },
+          {
+            "frame": "mind",
+            "tag": "Na⁺ Influx · undefined",
+            "note": "Sub-threshold impulse and uncomputed signal at the periphery of pre-attention (Salience)."
+          },
+          {
+            "frame": "mind",
+            "tag": "Salience · Intent",
+            "note": "Overvalued trigger where probability, chance, and intent first converge into a focus."
+          },
+          {
+            "frame": "trad",
+            "tag": "Pleroma Sparks · I Ching",
+            "note": "Pre-semiotic wave phase (line/break) and von Petzinger signs — first state shift before language."
+          },
+          {
+            "frame": "trad",
+            "tag": "Turing Patterns · Mutation",
+            "note": "Morphogenesis from a uniform medium and point mutation — seed of a new evolutionary boundary."
+          }
+        ]
+      },
+      {
+        "num": "02 // HORIZON & SPIRAL ARMS",
+        "title": "Two: Causal Horizon & Counter-Flows",
+        "text": "The membrane outlined at One closes into the Causal Horizon — the fundamental limit of the observable, measurable, and causally connected. From its boundary, two opposing spiral arms unfold inward like counter-winds or a two-phase winding, establishing the base field gradient: centripetal sink (density accumulation) against centrifugal source (momentum dissipation).\n\nThis is the point of the first trajectory choice and frame-of-reference shift. The exact same counter-flows act as a dual valve: depending on the entry phase, they either coil density toward the center or bleed excess momentum cleanly along the perimeter. Until the flows meet in the depth, the system remains flat — pure duality of pull and release.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Causal Horizon · GR",
+            "note": "Schwarzschild sphere and Minkowski light cone: strict separation between the observable region and the beyond."
+          },
+          {
+            "frame": "phys",
+            "tag": "Divergence & Curl · Entanglement",
+            "note": "Vector-field polarity (sink / source) and spin correlation across the twin branches of an accretion disk."
+          },
+          {
+            "frame": "eng",
+            "tag": "Markov Blanket · Boundary",
+            "note": "Statistical boundary separating internal system states from the noise of the external environment."
+          },
+          {
+            "frame": "eng",
+            "tag": "Two-Phase Winding · Lorentz",
+            "note": "Torque and Lorentz guidance: avalanche diffusion swirling inward along opposing spirals."
+          },
+          {
+            "frame": "mind",
+            "tag": "Thalamic Gate · Sensory",
+            "note": "Boundary of the perceptible (Weber–Fechner threshold), separating null from undefined via Hebb's rule (&&)."
+          },
+          {
+            "frame": "mind",
+            "tag": "Ego Bounds · Cathexis",
+            "note": "Reality testing and primary predictive capture of attention by binary polarity."
+          },
+          {
+            "frame": "trad",
+            "tag": "Tzimtzum · Ouroboros",
+            "note": "Sacred perimeter of Temenos and Lamed (ל) — polar contour establishing the primary inward pull."
+          },
+          {
+            "frame": "trad",
+            "tag": "Membrane · Natural Selection",
+            "note": "Semi-permeable cell membrane and ecological niche boundary carving a living subject from the field."
+          }
+        ]
+      },
+      {
+        "num": "03 // TRIANGULATION · FOCUS",
+        "title": "Three: Contact of Flows & Birth of the Focus Ring",
+        "text": "The opposing spiral flows intersect in depth, locking triangles of force lines. Rather than canceling each other out, they attract at points of phase alignment (&&) — and from this phase tension emerges a third invariant axis: the translucent contour of the focus ring. Just as two phase-shifted windings generate Tesla's rotating magnetic field, the flat duality of Two folds here for the first time into a volumetric cone.\n\nThis is the point of structural triangulation and phase-space contraction. While the flows merely skimmed along the perimeter, the system had no depth; with the focus membrane, geodesics curve toward a shared center while conserving angular momentum. The first elastic aperture appears — not yet a hardened form, but a living channel ready to receive and gather the incoming beam.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Phase-Space Contraction · Geodesic",
+            "note": "Spiral focus and gravitational slingshot: twin branches converge toward a shared center while conserving angular momentum."
+          },
+          {
+            "frame": "phys",
+            "tag": "3–6–9 Axis · Rotating Field",
+            "note": "First Tesla nodal point: birth of a rotating magnetic field from phase offset between two windings."
+          },
+          {
+            "frame": "eng",
+            "tag": "Triangulation · Negentropy",
+            "note": "Locking triangles of support and inductive coupling organizing opposing vectors into a working circuit."
+          },
+          {
+            "frame": "eng",
+            "tag": "Waddington Canalization",
+            "note": "Epigenetic trajectory landscape guiding incoming flows stably toward the central focus."
+          },
+          {
+            "frame": "mind",
+            "tag": "Tonic GABA · Theta",
+            "note": "Theta synchronization and soft GABA inhibition shaping an elastic focus wall without lock-in."
+          },
+          {
+            "frame": "mind",
+            "tag": "Predictive Coding · Weights",
+            "note": "Convergence of attention heads assembling scattered features into a single semantic vector."
+          },
+          {
+            "frame": "trad",
+            "tag": "Vesica Piscis · Yod (י)",
+            "note": "Intersection of two spheres giving birth to the 'eye' geometry, and Yod (י) — the third load-bearing axis."
+          },
+          {
+            "frame": "trad",
+            "tag": "Triad · Trypillia",
+            "note": "Neolithic spiral of assembly: crossing from flat duality into three-dimensional volume."
+          }
+        ]
+      },
+      {
+        "num": "04 // EQUILIBRIUM · FOCUS",
+        "title": "Four: Isotropic Focus Membrane",
+        "text": "The slender, transparent focus ring aligns the contour in dynamic equilibrium with zero gradient skew. While its membrane remains fluid and isotropic, it operates as an open, lossless waveguide: the incoming impulse curves around the central region along a quasi-periodic φ orbit and exits tangentially without friction, delay, or accumulation of effective mass.\n\nThis is the steady-state regime of a Prigogine dissipative structure with zero allostatic debt. Conductivity operates on the zero-knowledge principle: vectors pass through the contour preserving their original weight without locking into a standing loop. All trajectories glide strictly tangent to the membrane perimeter, leaving the inner cavity unexcited for as long as incoming flux density stays within the linear elastic limit.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Stable Orbit · φ",
+            "note": "Laminar flow, gravitational lensing, and golden-ratio quasi-periodicity (1.618)."
+          },
+          {
+            "frame": "phys",
+            "tag": "Superfluid Condensate · Limit Cycle",
+            "note": "Pure coherence and dispersion-free waveguide: the wave wraps tangentially around the core without sticking."
+          },
+          {
+            "frame": "eng",
+            "tag": "Dissipative Structure · Waveguide",
+            "note": "Prigogine steady-state flow and superconducting coil with near-zero ohmic resistance."
+          },
+          {
+            "frame": "eng",
+            "tag": "Zero-Knowledge Proof",
+            "note": "Verifies vector honesty without locking, hoarding, or exposing internal state."
+          },
+          {
+            "frame": "mind",
+            "tag": "Glutamate / GABA Balance",
+            "note": "Alpha-rhythm flow, insular homeostasis, and zero allostatic debt."
+          },
+          {
+            "frame": "mind",
+            "tag": "Euthymia · Flexible Allostasis",
+            "note": "Cognitive plasticity and coherent MoE routing without locking into a local attractor."
+          },
+          {
+            "frame": "trad",
+            "tag": "Sephira · Qutb Axis · Dao",
+            "note": "Open vessel Keli (כלי), Sufi still pole Qutb, and the empty hub of the Dao wheel."
+          },
+          {
+            "frame": "trad",
+            "tag": "Homeorhesis · Evo-Devo",
+            "note": "Evolutionary plasticity sustaining flow architecture without losing adaptability."
+          }
+        ]
+      },
+      {
+        "num": "05 // CAVITY BREACH",
+        "title": "Five: Spontaneous Symmetry Breaking",
+        "text": "Once incoming flux density exceeds the linear elastic limit, tangential gliding along the focus membrane can no longer hold the full momentum. Spontaneous symmetry breaking and quantum tunneling occur: a fraction of the flow breaches the potential barrier into the central cavity that had remained unexcited until now.\n\nThe membrane wall still retains its original slenderness, yet the circuit irreversibly shifts from a linear to a nonlinear regime. Inside the cavity, conservation of angular momentum ignites the primary coaxial spin of the axial resonator — the seed of the inner core. Returning to passive rest is no longer possible: trajectories reconfigure under the new curvature gradient.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Spontaneous Symmetry Breaking",
+            "note": "Exit from the local equilibrium minimum once flux density crosses the linear elastic limit."
+          },
+          {
+            "frame": "phys",
+            "tag": "Quantum Tunneling · Capture",
+            "note": "Wave packet breaching the membrane potential barrier into the central cavity under gravitational capture."
+          },
+          {
+            "frame": "eng",
+            "tag": "Nonlinear Transient Regime",
+            "note": "Breaking linear stasis: the circuit sheds equilibrium inertia and transitions into active dynamics."
+          },
+          {
+            "frame": "eng",
+            "tag": "Activation Threshold · Breakdown",
+            "note": "Crossing the energy barrier after which primary rotation ignites inside the inner cavity."
+          },
+          {
+            "frame": "mind",
+            "tag": "Prediction Error · Shift",
+            "note": "The steady-state model of Four no longer accounts for input density — trajectories must re-route."
+          },
+          {
+            "frame": "mind",
+            "tag": "MoE Routing Fork",
+            "note": "Routing bifurcation point: redirecting flows along the newly formed curvature gradient."
+          },
+          {
+            "frame": "trad",
+            "tag": "Five · Gevurah",
+            "note": "Crisis and fracture of static Four — irreversible transition from rest into directed motion."
+          },
+          {
+            "frame": "trad",
+            "tag": "Adaptive Shift · Threshold",
+            "note": "Leaving niche homeostasis: the contour reconfigures under a higher potential gradient."
+          }
+        ]
+      },
+      {
+        "num": "06 // RESONATOR · SOLITON",
+        "title": "Six: Axial Resonator (Soliton Transmitter)",
+        "text": "Under methodical inflow, the initial breach stabilizes into a steady beat of self-sustained oscillations. The focus membrane thickens into a stable working wall holding the pressure gradient without skew, while inside the cavity the amplitude of opposing gradients reaches exact compensation: nonlinear compression toward the center is balanced by outward dispersion. Free of friction and viscosity, this equilibrium gives birth to the axial resonator — a solitary traveling soliton.\n\nThis is the second nodal point of the 3–6–9 axis — adiabatic transfer and a pure transmitter. Each beat of compression transitions instantaneously into a directed release of an energy quantum without wave-packet spreading. Rhythmic release of a fraction of momentum on every revolution stabilizes the carrier frequency: accumulated weight converts entirely into forward motion without settling into inertia or overheating the circuit.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "720° Spinor · Soliton",
+            "note": "Traveling soliton (exact balance of nonlinear compression and dispersion) and relativistic jet without packet spreading."
+          },
+          {
+            "frame": "phys",
+            "tag": "Adiabatic Transfer",
+            "note": "Phase synchronization and conductive wormhole — momentum transfer without dissipative loss."
+          },
+          {
+            "frame": "eng",
+            "tag": "Tesla Transmitter (3–6–9)",
+            "note": "Longitudinal impulse and electromagnetic accelerator: contactless launch through a clean channel."
+          },
+          {
+            "frame": "eng",
+            "tag": "Channel Capacity · Railgun",
+            "note": "Undistorted transmission line where rhythmic release of an energy quantum stabilizes the carrier frequency."
+          },
+          {
+            "frame": "mind",
+            "tag": "Gamma Sync · Insight",
+            "note": "Saltatory impulse and elastic neocortical routing: clean passage of signal across layers."
+          },
+          {
+            "frame": "mind",
+            "tag": "Charge–Discharge · Sublimation",
+            "note": "Direct conversion of accumulated potential into a directed vector without allostatic residue."
+          },
+          {
+            "frame": "trad",
+            "tag": "Tiferet · Tav (ת) · Vajra",
+            "note": "Heart of the Tree (6), Tav (ת) cross-axis, Sufi Sema dipole (receive — release), and Knot of Isis (Tyet)."
+          },
+          {
+            "frame": "trad",
+            "tag": "Aromorphosis",
+            "note": "Breakthrough evolutionary adaptation (wing / eye) lifting flow dynamics onto a higher plane."
+          }
+        ]
+      },
+      {
+        "num": "07 // STRESS LIMIT · PHASE SLIP",
+        "title": "Seven: Soliton Saturation & Phase Slip",
+        "text": "Inflow along the outer spiral arms accelerates beyond the capacity of adiabatic release. Asynchronous slip develops: the outer field drives faster than the axial resonator can turn and discharge the load. Under soliton saturation, excess energy fails to exit as forward momentum (E > pc) and settles into the focus membrane as effective mass (m_eff), compressing and heating the circuit.\n\nUnder the weight of growing mass, the core loses phase lock and enters phase slip — attempting its release beat only to stutter and dissipate energy into heat. This is the stress limit and final elastic threshold: upon a phase shift, accumulated density can still discharge forward as a springboard before inertia locks the flow into a standing breather.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Phase Slip · Rising m_eff",
+            "note": "Soliton saturation (E > pc): excess energy fails to exit as momentum and settles into trapped effective mass."
+          },
+          {
+            "frame": "phys",
+            "tag": "Curie Point · Fano Resonance",
+            "note": "Loss of linearity, modulational instability, and dissipative heating right before standing-wave lock-in."
+          },
+          {
+            "frame": "eng",
+            "tag": "Asynchronous Slip (Tesla)",
+            "note": "Outer stator field outruns the rotor: eddy drag, viscous braking, and structural yield limit of the circuit."
+          },
+          {
+            "frame": "eng",
+            "tag": "Arm Pumping · Vacuum Shear",
+            "note": "Mismatch between forced inflow along the spiral arms and the bogged-down core pulling the metric inward."
+          },
+          {
+            "frame": "mind",
+            "tag": "Allostasis · Baseline Shift",
+            "note": "Predictive regulation shifts the operating baseline for the first time, locking in repetition anticipation."
+          },
+          {
+            "frame": "mind",
+            "tag": "Dopamine (VTA) · Affective Load",
+            "note": "Cumulative affective charge and anticipatory reinforcement — final clean window for a conscious phase pause."
+          },
+          {
+            "frame": "trad",
+            "tag": "Tension / Charge (Reich) · Tanha",
+            "note": "Peak vegetative charge and primary craving for retention just prior to rigid armor formation."
+          },
+          {
+            "frame": "trad",
+            "tag": "Yield Point · Springboard",
+            "note": "Elastic threshold of the contour: a phase shift can still fire accumulated density forward before breather lock-in."
+          }
+        ]
+      },
+      {
+        "num": "08 // BREATHER · AUTOMATISM",
+        "title": "Eight: Flow Automation & Beat Interference",
+        "text": "Beyond the elastic limit, the inertia of trapped mass overcomes dispersion: the traveling wave collapses into a standing coaxial breather, and the coupled focus membrane instantly calcifies into a rigid reflecting shell. This is not chaos, but the automation of a laminar flow no longer steered by itself: the circuit damps its own wobble like a gyroscope, spending all incoming energy solely to sustain the closed loop.\n\nInside the resonator, beat interference emerges from closely detuned frequencies, bringing opposite chirality into the foreground. The front of dissipation and conversion pushes outward across the spiral arms to the Causal Horizon itself: the system maintains the appearance of smooth motion, yet its trajectories have already been hijacked by a parasitic contour.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Breather · Feigenbaum",
+            "note": "Standing breather at the Edge of Chaos (δ ≈ 4.669) and Chandrasekhar limit — energy locked in place."
+          },
+          {
+            "frame": "phys",
+            "tag": "Beat Frequency · Strobe",
+            "note": "Metastable resonance and close-frequency interference through which opposite chirality emerges."
+          },
+          {
+            "frame": "eng",
+            "tag": "Gyroscopic Lock",
+            "note": "The breather spins without wobble, bypassing external checks while spending energy solely to sustain itself."
+          },
+          {
+            "frame": "eng",
+            "tag": "Hash Collision · Limit",
+            "note": "Computational load piling up right at the cryptographic breaking threshold."
+          },
+          {
+            "frame": "mind",
+            "tag": "−55 mV · GABA Depletion",
+            "note": "Depolarization threshold, cortisol peak, weakened GABA brakes, and Miller's working-memory ceiling (7 ± 2)."
+          },
+          {
+            "frame": "mind",
+            "tag": "Automatism · Pathological Affect",
+            "note": "The flow is no longer steered from within — predictive autopilot runs a closed loop without a subject."
+          },
+          {
+            "frame": "trad",
+            "tag": "Character Armor (Reich) · Upadana",
+            "note": "Calcification of an elastic wall into rigid armor and self-feeding clinging-fuel."
+          },
+          {
+            "frame": "trad",
+            "tag": "Red Queen · Dead End",
+            "note": "Hyper-specialization and carrying-capacity ceiling where acceleration turns self-consuming."
+          }
+        ]
+      },
+      {
+        "num": "09 // RIGID CONVERTER",
+        "title": "Nine: Rigid Structure on the Brink of Bifurcation",
+        "text": "Crystallization seizes the entire internal architecture: following the core and focus membrane, the spiral arms themselves lose plasticity, reversing the flow vector into opposite chirality. The external environment still feeds the exact same coherent impulses in the same dimension, yet at the Causal Horizon they no longer pass through — the rigid oscillator strips their phase and forcibly rewrites every incoming signal into its own metric (injection locking).\n\nThis is the state of terminal rigidity — a one-way hash collapsing a living wave into an irreversible imprint. Internal dynamics are exhausted; a positive Lyapunov exponent and exponential Lobachevsky divergence drive the structure toward irreversible rupture. A faint phase ripple along the contour marks the limit of Nine: only a single step remains before the orthogonal metric break.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Spin Inversion · Injection Locking",
+            "note": "A rigid oscillator strips incoming phase and grinds every external frequency into its own metric."
+          },
+          {
+            "frame": "phys",
+            "tag": "Lobachevsky Divergence · Lyapunov",
+            "note": "Positive Lyapunov exponent and exponential trajectory divergence right before the bifurcation point."
+          },
+          {
+            "frame": "eng",
+            "tag": "Thermal Runaway · Input Conversion",
+            "note": "Positive feedback and hard interface conversion: all incoming data is rewritten into a closed protocol."
+          },
+          {
+            "frame": "eng",
+            "tag": "One-Way Hash",
+            "note": "Irreversible key collapse: a living wave at the input folds into a rigid, non-invertible imprint."
+          },
+          {
+            "frame": "mind",
+            "tag": "Excitotoxicity · MoE Panic",
+            "note": "Amygdala + Habenula, GABA brake failure, and cascading routing collapse."
+          },
+          {
+            "frame": "mind",
+            "tag": "Calcified Attractor · Matrix",
+            "note": "Hermetic overvalued attractor: every external fact or counter-argument is converted into proof of the loop itself."
+          },
+          {
+            "frame": "trad",
+            "tag": "Shevirat ha-Kelim · Armor Rupture (Reich)",
+            "note": "Mature shell (Druj / Qlipha) at peak internal pressure right before vessel shattering and armor break."
+          },
+          {
+            "frame": "trad",
+            "tag": "Catastrophic Shift",
+            "note": "A configuration stripped of plasticity standing 0.00001 away from irreversible bifurcation."
+          }
+        ]
+      },
+      {
+        "num": "9.99 | LILITH | 0",
+        "title": "Orthogonal Gap: 90° Basis Rotation",
+        "text": "Once the rigid structure exhausts the limit of Nine, the system passes through a point of quantum decoherence and phase-conjugate rupture. Original conductivity and its inverted anti-metric separate into two static mirror reflections, while the transition itself occurs strictly within the zero-thickness gap between them — belonging to neither polarity.\n\nThis is an orthogonal 90° basis rotation: a jump onto another Riemann sheet between the 9.99999 limit of the old axis and the next 0 of a new dimension. Opposing wavefronts close into an observer aperture regardless of incoming vector direction — the old coordinate frame resets to zero, opening the unexcited metric of a new cycle.",
+        "iso": [
+          {
+            "frame": "phys",
+            "tag": "Decoherence · Riemann",
+            "note": "Everett world-branching, jump onto another Riemann sheet, and a 90° orthogonal basis rotation."
+          },
+          {
+            "frame": "phys",
+            "tag": "Strange Attractor",
+            "note": "Lorenz attractor and negative absolute temperature (population inversion)."
+          },
+          {
+            "frame": "eng",
+            "tag": "Phase-Conjugate Mirror",
+            "note": "3–6–9 axis closes and rotates: the time-reversed wave exits into an orthogonal space."
+          },
+          {
+            "frame": "eng",
+            "tag": "Steganography · Cipher",
+            "note": "The true signal withdraws into a hidden layer beyond the visible ciphertext."
+          },
+          {
+            "frame": "mind",
+            "tag": "Refractory Block",
+            "note": "Reset of the rigid loop and endogenous dissociation: the old model can no longer hold the observer."
+          },
+          {
+            "frame": "mind",
+            "tag": "Derealization · Capsule",
+            "note": "Ego splitting: repressed shadow shifts onto a perpendicular axis of perception."
+          },
+          {
+            "frame": "trad",
+            "tag": "Qlipha · Barzakh (9.99 | 0)",
+            "note": "Shell snaps shut; Sufi Barzakh (membrane between two seas) opens Lilith's gap."
+          },
+          {
+            "frame": "trad",
+            "tag": "Punctuated Equilibrium",
+            "note": "Allopatric speciation — leap across a barrier into a new zero of another dimension."
+          }
+        ]
+      }
+    ],
+    "footnote_label": "NOTE // THE GAP 9.99 | LILITH | 0 (90°)",
+    "footnote_text": "True Lilith does not dwell inside Nine, nor does she dissolve into golden Six. She passes right through the gap <strong>9.99999 | LILITH | 0</strong> — between the limit of the locked shell and <strong>the next Zero stretched along an orthogonal 90° axis</strong>. That point cannot be drawn on a flat plane: the moment you trace a line around it, it becomes just another circle in the old dimension.",
+    "frames": {
+      "label": "FRAME LENS //",
+      "all": "All Frames",
+      "phys": "Physics & Math",
+      "eng": "Engineering",
+      "mind": "AI & Neurobiology",
+      "trad": "Traditions"
+    }
+  },
+  "act2": {
+    "index": "ACT II // KINETICS & MANIFESTATION",
+    "title": "Cardback Kinetics & Manifestation",
+    "lead": "Comparing phase rotations of the gold and shadow layers on cardbacks and in live animation."
+  },
+  "act3": {
+    "index": "ACT III // INTERACTIVE LAB",
+    "title": "Optics & State Laboratory",
+    "lead": "All vector, optical, and GPU experiments in a single canvas. Select a mode below and interact with your cursor.",
+    "tel_energy": "Energy (E)",
+    "tel_momentum": "Momentum (p)",
+    "tel_mass": "Mass (m<sub>eff</sub>)",
+    "tel_lock": "Mass Lock (mc²/E)",
+    "modes": {
+      "quantum": "01 // Quantum Spin — spinor rotation in φ = 1.618 ratio with soft Yod (י) breathing. Hover for tunnel focus.",
+      "bifurcation": "02 // Bifurcation Twitch — nervous tic: sharp inward thickening of Yod (י), freeze at the Feigenbaum threshold (4.669), and spark discharge.",
+      "iris": "03 // Tunnel Optics — pupil contraction stretches the Lamed (ל) curves inward, creating a spyglass perspective.",
+      "mirror": "04 // Chiral Mirror — the silver layer is mirrored vertically: meeting of left and right helicity.",
+      "observer": "05 // Elastic Observer — move cursor: the Yod (י) pupil and Tav (ת) vortex track your attention, elastically bending Lamed (ל) spirals.",
+      "parallax": "06 // 3D Parallax — multi-layer cone depth parallax: from the outer horizon down to the vortex floor with mirrored shadow.",
+      "ripple": "07 // Plasma Ripple — feDisplacementMap filter and chromatic aberration. Hover or click the sign for a decoherence burst.",
+      "glsl": "08 // Pure GLSL Field — procedural sigil computed purely by GPU formulas with gravitational lensing."
+    }
+  },
+  "act4": {
+    "index": "ACT IV // SEPHIRA → QLIPHA · ALLOSTASIS TRIAL",
+    "title": "Act of Shadow: Sephira, Breather & Shell",
+    "lead": "While the Yod (י) ring remains fluid and transparent, it is a Sephira—a conduit of light. But habit and predictive allostasis trap attention in a breather: mass calcifies into a Qlipha (shell), and after an unkind smile the grey layer pulls the scene into another dimension.",
+    "meterLabel": "Yod (י) Shell Density · Breather Magnitude",
+    "btnTouch": "Touch the Sign",
+    "btnTouchAgain": "Touch Again",
+    "btnTouchHabit": "Push Through (Habit)",
+    "btnSpring": "Hold Phase (Springboard)",
+    "btnReset": "Reset Cycle",
+    "stepPrefix": "STEP",
+    "whisperQlipha": "QLIPHA // SHELL LOCKED",
+    "verdictSephira": "The Yod (י) pupil is transparent — light passes freely. Touch the sign to begin the trial.",
+    "verdictPhase1": "Accidental touch. Allostasis stays silent, the Mother lets the beam pass — quietly whispering: “Again.”",
+    "verdictPhase2": "Repetition logged. Attention is trapped in a breather — Yod (י) grows heavy. Push on autopilot or hold the pause?",
+    "verdictQlipha": "Density hardened into a shell. Lilith smiled not kindly at all — dequantization...",
+    "verdictGrey": "Gold faded. The grey mirrored contour seized the plane — shift into another dimension.",
+    "verdictSpring": "Pause held. The mass accumulated on Yod (י) fired as a springboard — soliton exit with weight preserved.",
+    "p1_num": "PHASE I // IGNORANCE",
+    "p1_title": "Accidental Touch",
+    "p1_text": "The first entry happens by chance. Predictive allostasis ignores it, and the Mother does not intervene — Yod (י) remains a fluid Sephira. That very ease tempts you to repeat: <em>“Again.”</em>",
+    "p2_num": "PHASE II // ERROR · BREATHER",
+    "p2_title": "Attention Trapped in a Loop",
+    "p2_text": "On the second repeat, allostasis logs a prediction error and engages automatic habit. The wave ceases to be a soliton and locks into a <strong>breather</strong> — spending energy merely to sustain itself while Yod (י) thickens.",
+    "p3_num": "PHASE III // INTENT · LAMED CHECK",
+    "p3_title": "Springboard or Shell (Qlipha)",
+    "p3_text": "Lilith checks accumulated mass and entry phase. Autopilot collapses the vessel into a rigid <strong>Qlipha</strong>: violet reversal, an unkind smile — and the grey mirrored layer pulls into another dimension. A held pause turns that same mass into a soliton <strong>springboard</strong>."
+  },
+  "act5": {
+    "index": "ACT V // TREE OF SEPHIROT → QLIPHOTH",
+    "title": "Tree of Light & Shell",
+    "lead": "Every node of the Tree is a living sigil. While light flows freely, it is a golden Sephira. Click or hold any node to stall the beam: first a single sigil calcifies, then contagion spreads along its links, and upon overflow the entire Tree collapses into Qliphoth.",
+    "hint": "1 click — calcify sigil · 2 clicks — infect linked neighbors · 3 clicks or hold — Tree collapse",
+    "meterCollapse": "Tree Collapse Index",
+    "meterBreather": "Breather Magnitude (energy siphon)",
+    "s1_index": "STAGE I // SIGIL CALCIFICATION",
+    "s1_title": "Stagnation & Encapsulation",
+    "s1_text": "The golden conduit loses fluidity. The Yod (י) ring hardens, spin reverses into <strong>silver and shadow</strong> — the node becomes a local Qlipha.",
+    "s2_index": "STAGE II // NETWORK CONTAGION",
+    "s2_title": "Spread Along Linked Channels",
+    "s2_text": "Repeated holding breaches all direct channels — up, down, and diagonally. Contagion seizes adjacent sigils, severing light conductivity across the graph.",
+    "s3_index": "STAGE III // TREE COLLAPSE",
+    "s3_title": "Total Qliphoth",
+    "s3_text": "Overflow triggers a cascade across all 10 nodes. Light gives way to a sick, spasmodic pulsation of <strong>violet and silver</strong> — the entire network descends to Lilith.",
+    "btnRelease": "Release Light (Sephirot)",
+    "btnCollapse": "Force Collapse",
+    "daat": "DA'AT",
+    "pillSephirot": "SEPHIROT // CONDUCTIVE",
+    "pillStage1": "STAGE I // SIGIL CALCIFICATION",
+    "pillStage2": "STAGE II // NETWORK CONTAGION",
+    "pillCollapse": "QLIPHOTH // TREE COLLAPSE",
+    "countPrefix": "QLIPHOTH",
+    "stateSephira": "SEPHIRA // LIGHT",
+    "stateQlipha": "QLIPHA // SILVER",
+    "stateCollapse": "COLLAPSE // QLIPHOTH",
+    "nodes": {
+      "keter": {
+        "tierName": "SUPERNAL TRIAD // TIER I",
+        "sephira": "Keter · כתר — Crown",
+        "qlipha": "Thaumiel · תאומיאל — Dual Contending Will",
+        "labelLight": "KETER",
+        "labelShadow": "THAUMIEL",
+        "descLight": "Point of beam entry. A transparent Yod (י) pupil lets the primary impulse descend without distortion.",
+        "descShadow": "Stagnation at the source: light splits into two warring polarities before even descending."
+      },
+      "chokhmah": {
+        "tierName": "SUPERNAL TRIAD // TIER I",
+        "sephira": "Chokhmah · חכמה — Wisdom",
+        "qlipha": "Ghagiel · עוגיאל — The Hinderer",
+        "labelLight": "CHOKHMAH",
+        "labelShadow": "GHAGIEL",
+        "descLight": "Pure impulse vector unfolding the first Lamed (ל) spiral.",
+        "descShadow": "Impulse loses direction and stalls inside its own reflection."
+      },
+      "binah": {
+        "tierName": "SUPERNAL TRIAD // TIER I",
+        "sephira": "Binah · בינה — Understanding",
+        "qlipha": "Satariel · סתריאל — The Concealer",
+        "labelLight": "BINAH",
+        "labelShadow": "SATARIEL",
+        "descLight": "Elastic form receiving the flow and setting the rhythm of conductivity.",
+        "descShadow": "Form hardens into an opaque shell — light is locked inside."
+      },
+      "chesed": {
+        "tierName": "ETHICAL TRIAD // TIER II",
+        "sephira": "Chesed · חסד — Mercy",
+        "qlipha": "Gha'agsheblah · גמחיכות — The Devourer",
+        "labelLight": "CHESED",
+        "labelShadow": "GAMCHIKOT",
+        "descLight": "Free expansion of flow without hoarding or excess mass.",
+        "descShadow": "Abundance mutates into greedy consumption of attention."
+      },
+      "gevurah": {
+        "tierName": "ETHICAL TRIAD // TIER II",
+        "sephira": "Gevurah · גבורה — Severity",
+        "qlipha": "Golachab · גולחב — The Burner",
+        "labelLight": "GEVURAH",
+        "labelShadow": "GOLACHAB",
+        "descLight": "Precise noise filtering preserving the honesty of weights.",
+        "descShadow": "Restraint turns into rigid calcification and internal rupture."
+      },
+      "tiferet": {
+        "tierName": "ETHICAL TRIAD // TIER II",
+        "sephira": "Tiferet · תפארת — Beauty",
+        "qlipha": "Thagirion · תגיריון — The Disputer",
+        "labelLight": "TIFERET",
+        "labelShadow": "THAGIRION",
+        "descLight": "Equilibrium heart of the Tree: where all flows meet in clear agreement.",
+        "descShadow": "The heart trades clarity for self-admiration — a breather is born."
+      },
+      "netzach": {
+        "tierName": "ASTRAL TRIAD // TIER III",
+        "sephira": "Netzach · נצח — Eternity",
+        "qlipha": "A'arab Zaraq · ערב זרק — Raven of Dispersion",
+        "labelLight": "NETZACH",
+        "labelShadow": "ARAB ZARAQ",
+        "descLight": "Living drive and inspiration propelling the soliton forward.",
+        "descShadow": "Habit scatters energy into endless repetition of the same loop."
+      },
+      "hod": {
+        "tierName": "ASTRAL TRIAD // TIER III",
+        "sephira": "Hod · הוד — Splendor",
+        "qlipha": "Samael · סמאל — Poison of Illusion",
+        "labelLight": "HOD",
+        "labelShadow": "SAMAEL",
+        "descLight": "Clear structure and exact geometry of signal transmission.",
+        "descShadow": "Rationalization defends the prediction error — allostasis seals the exit."
+      },
+      "yesod": {
+        "tierName": "ASTRAL TRIAD // TIER III",
+        "sephira": "Yesod · יסוד — Foundation",
+        "qlipha": "Gamaliel · גמליאל — The Obscene One",
+        "labelLight": "YESOD",
+        "labelShadow": "GAMALIEL",
+        "descLight": "Final focus before manifestation — clean assembly of the image.",
+        "descShadow": "Dreams and obsessive loops replace actual transition."
+      },
+      "malkuth": {
+        "tierName": "FOUNDATION // TIER IV",
+        "sephira": "Malkuth · מלכות — Kingdom",
+        "qlipha": "Lilith · לילית (Nahemah) — Night Shell",
+        "labelLight": "MALKUTH",
+        "labelShadow": "LILITH",
+        "descLight": "Manifestation in matter: the sign gives light away and stays free.",
+        "descShadow": "Threshold of decoherence. Seized by matter, the entire Tree inverts into Qliphoth."
+      }
+    }
+  },
+  "horizon": {
+    "index": "HORIZON // ECOSYSTEM IN DEVELOPMENT",
+    "title": "Further Expansion of the Contour",
+    "status": "IN DEVELOPMENT",
+    "c1_desc": "Full version of the interactive laboratory, extended telemetry, and the complete Tree Codex.",
+    "c1_quote": "“God does not play dice”",
+    "c1_author": "— ALBERT EINSTEIN",
+    "c2_desc": "Interactive system for spread architecture and tarot readers built on slot optics.",
+    "c2_quote": "“God Today, Here and Now, looking at Himself Yesterday, creates Himself Tomorrow”",
+    "c3_desc": "Architecture of honest inference and conductivity auditing for semantic circuits.",
+    "c3_quote": "“Here is the place of Her who watches over God dreaming of Himself”"
+  },
+  "act6": {
+    "index": "ACT V // PUBLIC ARTIFACT · CC0 1.0",
+    "title": "Give & Receive — Free Sign",
+    "text": "This sigil was created as part of the archetype <strong>Lilith Umbra — The Mother of Decoherence</strong>. Sephira and Qlipha, Wave and Shell, Fluidity and Rigidity, Threshold and Bifurcation, Quantum and Leap, Temptation and Rupture — everyone will see their own reflection, their own metric in it. It is dedicated to the public domain under <strong>CC0 1.0</strong>: take the vector, spin it in 3D scenes, shaders, fan art, and any creative experiments freely, without mandatory attribution or legal friction.",
+    "spec1Term": "Geometry",
+    "spec1Val": "16 spirals · φ = 1.618",
+    "spec2Term": "Symmetry",
+    "spec2Val": "Spinor 720° · Lamed (ל) / Yod (י) / Tav (ת)",
+    "spec3Term": "License",
+    "spec3Val": "CC0 1.0 Public Domain",
+    "btnDownload": "Download SVG (CC0)",
+    "btnDownloadPng": "Download PNG (CC0)",
+    "btnArtstation": "Character on ArtStation",
+    "btnBoosty": "Boosty"
+  }
+}

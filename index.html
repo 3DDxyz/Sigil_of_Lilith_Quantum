@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sigil of Lilith Quantum — Sacred Geometry, WebGL Lab &amp; Tree of Sephirot / Qliphoth (CC0)</title>
+    <meta name="description" content="Interactive sacred geometry artifact by 3DDxyz: Sigil of Lilith Quantum built on 16 golden ratio spirals (φ = 1.618), WebGL gravitational lensing, relativistic mass telemetry, and interactive Tree of Sephirot to Qliphoth. CC0 1.0 Public Domain." />
+    <meta name="keywords" content="Sigil of Lilith, Lilith Umbra, sacred geometry, golden ratio, 1.618, quantum decoherence, bifurcation, Feigenbaum constant, Sephirot, Qliphoth, Kabbalah, computational psychiatry, allostasis, breather soliton, WebGL shader, SVG CC0, 3DDxyz" />
+    <meta name="author" content="3DDxyz" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sigil of Lilith Quantum — Interactive Sacred Geometry Artifact (CC0)" />
+    <meta property="og:description" content="16 golden spirals (φ = 1.618), WebGL gravitational lensing, relativistic mass telemetry, and interactive Tree of Sephirot &amp; Qliphoth. Free CC0 vector artifact." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body class="page">
+    <!-- ======================================================================
+         ACT NAVIGATION (Acts I–V)
+         ====================================================================== -->
+    <nav class="site-nav" aria-label="Act navigation">
+      <a class="site-nav__brand" href="#prologue">LILITH // QUANTUM</a>
+      <div class="site-nav__links">
+        <a class="site-nav__link" href="#act-genesis" data-i18n="nav.genesis">Act I · Genesis</a>
+        <a class="site-nav__link" href="#act-kinetics" data-i18n="nav.kinetics">Act II · Kinetics</a>
+        <a class="site-nav__link" href="#act-lab" data-i18n="nav.lab">Act III · Lab</a>
+        <a class="site-nav__link" href="#act-tree" data-i18n="nav.tree">Act IV · Tree</a>
+        <a class="site-nav__link" href="#act-artifact" data-i18n="nav.artifact">Act V · Artifact</a>
+      </div>
+      <div class="site-nav__lang" role="group" aria-label="Language switcher">
+        <button class="site-nav__lang-btn site-nav__lang-btn_state_active" type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button class="site-nav__lang-btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </nav>
+
+    <!-- ======================================================================
+         PROLOGUE: FULLSCREEN WEBGL SHADER (HERO)
+         ====================================================================== -->
+    <header class="hero-stage" id="prologue">
+      <canvas class="hero-stage__canvas" id="hero-gl-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-stage__overlay">
+        <span class="hero-stage__subtitle" data-i18n="hero.subtitle">LILITH UMBRA // SACRED GEOMETRY ARTIFACT</span>
+        <h1 class="hero-stage__title" data-i18n="hero.title">Sigil of Lilith Quantum</h1>
+        <p class="hero-stage__lead" data-i18n="hero.lead">
+          An axial view into the bifurcation cone and the threshold of quantum decoherence. 16 golden spirals (&phi;&nbsp;=&nbsp;1.618), dual Lamed (ל) flow, the Yod (י) pupil, and the counter-rotating Tav (ת) vortex.
+        </p>
+        <div class="hero-stage__actions">
+          <a class="action-btn action-btn_theme_gold" href="#act-lab" data-i18n="hero.btnLab">Open Laboratory</a>
+          <a class="action-btn action-btn_theme_ghost" href="#act-genesis" data-i18n="hero.btnGenesis">Sign History</a>
+        </div>
+      </div>
+
+      <div class="hero-stage__hud" data-i18n="hero.hud">Move cursor to warp metric &middot; Click to emit pulse</div>
+    </header>
+
+    <main class="page__main">
+      <!-- ====================================================================
+           ACT I: GENESIS (ORIGIN DRAFT + INTERACTIVE 00 -> 09 -> 9.99)
+           ==================================================================== -->
+      <section class="act-section act-section_theme_genesis" id="act-genesis">
+        <header class="act-header">
+          <span class="act-header__index" data-i18n="act1.index">ACT I // GENESIS &amp; TOPOLOGY</span>
+          <h2 class="act-header__title" data-i18n="act1.title">Genesis of the Conduit: 0 → 9.99 | 0</h2>
+          <p class="act-header__lead" data-i18n="act1.lead">
+            From the raw insight sketch to the step-by-step assembly of the golden φ-conduit, the 7+2 load threshold, and the orthogonal gap 9.99 | LILITH | 0.
+          </p>
+        </header>
+
+        <article class="genesis-origin">
+          <div class="genesis-origin__visual">
+            <div class="genesis-origin__card">
+              <div class="genesis-origin__frame"></div>
+              <img class="genesis-origin__img" src="./assets/Sigli_Deco_Lilith_Quantum_0.jpg" alt="Origin raw pencil sketch V0.0" />
+              <span class="genesis-origin__caption" data-i18n="act1.draft_caption">RAW SKETCH // V0.0</span>
+            </div>
+          </div>
+
+          <div class="genesis-origin__body">
+            <span class="genesis-origin__badge" data-i18n="act1.draft_badge">ORIGIN DRAFT // INSIGHT &amp; VISION</span>
+            <h3 class="genesis-origin__title" data-i18n="act1.draft_title">Zero Ontology. Pure Invariant &phi;.</h3>
+            <p class="genesis-origin__text" data-i18n-html="act1.draft_p1">
+              This pencil sketch is where the geometry revealed its trap: a continuous Fibonacci spiral trying to accumulate mass inevitably collapses into a black point. Rescuing the flow required a quantum gap between the outer horizon and the inner core.
+            </p>
+            <p class="genesis-origin__text" data-i18n-html="act1.draft_p2">
+              Every curve, the Yod (י) pupil, and even the sparks outside the event horizon lie on <strong>16 golden ratio spirals (φ = 1.618)</strong> — the point of maximum stability against resonant chaos (KAM theorem). No artificial mysticism: <strong>any “noise” is simply someone else’s metric</strong> projected onto a frame that lacks the resolution to read it.
+            </p>
+            <p class="genesis-origin__text genesis-origin__text_accent_gold" data-i18n-html="act1.draft_p3">
+              The golden sign itself is not Lilith — it is an open vessel of conductivity (Sephira / soliton). <strong>Lilith is neither here nor there:</strong> not in the light, not in the shell, but on the threshold checking the honesty of vectors.
+            </p>
+          </div>
+        </article>
+
+        <div class="genesis-seq" id="genesis-seq">
+          <div class="genesis-seq__visual">
+            <div class="genesis-seq__stage genesis-seq__stage_step_0" id="genesis-stage">
+              <div class="genesis-seq__topbar">
+                <span class="genesis-seq__pill" id="genesis-phase-pill">00 // VOID &middot; &phi; LATTICE</span>
+                <span class="genesis-seq__counter" id="genesis-step-counter">PHASE 00 / 09</span>
+              </div>
+
+              <div class="genesis-seq__canvas">
+                <svg class="genesis-seq__svg" viewBox="0 0 529.17 529.17" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive 00 to 9.99 genesis of the Sigil">
+                  <title>Sigil Genesis 00–09 &amp; 9.99 | LILITH | 0</title>
+                  <g class="genesis-seq__phi-grid" id="genesis-phi-grid" aria-hidden="true"></g>
+                  <circle class="genesis-seq__far-horizon" id="genesis-far-horizon" cx="264.58" cy="264.58" r="246" fill="none" />
+
+                  <g class="genesis-seq__silver-twin" id="genesis-silver-twin" aria-hidden="true">
+                    <g class="genesis-seq__silver-vortex"><path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" /></g>
+                    <circle cx="264.58" cy="264.58" r="63.88" fill="none" stroke-width="10.666" />
+                    <g class="genesis-seq__silver-lamed"><path transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" /><path transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" /></g>
+                    <circle cx="264.58" cy="264.58" r="167.25" fill="none" stroke-width="4.7675" />
+                    <g class="genesis-seq__silver-sparks"><path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" /></g>
+                  </g>
+
+                  <g class="genesis-seq__sigil-root" id="genesis-sigil-root">
+                    <g class="genesis-seq__layer genesis-seq__layer-sparks" id="genesis-sparks">
+                      <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                      <path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" />
+                    </g>
+                    <circle class="genesis-seq__layer genesis-seq__layer-outer" id="genesis-outer" cx="264.58" cy="264.58" r="167.25" fill="none" stroke-width="4.7675" />
+                    <g class="genesis-seq__layer genesis-seq__layer-lamed" id="genesis-lamed">
+                      <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                      <path transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" /><path transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" />
+                    </g>
+                    <circle class="genesis-seq__layer genesis-seq__layer-yod" id="genesis-yod" cx="264.58" cy="264.58" r="65.96" fill="none" stroke-width="6.5" />
+                    <g class="genesis-seq__vortex-silver" id="genesis-vortex-silver" aria-hidden="true">
+                      <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                      <path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" />
+                    </g>
+                    <g class="genesis-seq__layer genesis-seq__layer-vortex" id="genesis-vortex">
+                      <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                      <path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" />
+                    </g>
+                  </g>
+
+                  <g class="genesis-seq__violet-mirror" id="genesis-violet-mirror" aria-hidden="true">
+                    <g class="genesis-seq__violet-mirror-sparks"><circle cx="264.58" cy="264.58" r="264.58" fill="none" /><path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" /></g>
+                    <g class="genesis-seq__violet-mirror-lamed" id="genesis-violet-mirror-lamed"><circle cx="264.58" cy="264.58" r="264.58" fill="none" /><path transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" /><path transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" /></g>
+                    <g class="genesis-seq__violet-mirror-vortex"><circle cx="264.58" cy="264.58" r="264.58" fill="none" /><path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" /></g>
+                  </g>
+
+                  <g class="genesis-seq__gold-twin" id="genesis-gold-twin" aria-hidden="true">
+                    <g class="genesis-seq__gold-vortex"><path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" /></g>
+                    <circle cx="264.58" cy="264.58" r="63.88" fill="none" stroke-width="10.666" />
+                    <g class="genesis-seq__gold-lamed"><path transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" /><path transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" /></g>
+                    <circle cx="264.58" cy="264.58" r="167.25" fill="none" stroke-width="4.7675" />
+                    <g class="genesis-seq__gold-sparks"><path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" /></g>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="genesis-seq__nav">
+                <button class="genesis-seq__arrow" type="button" id="genesis-prev" aria-label="Previous phase">&larr;</button>
+                <div class="genesis-seq__dots" role="group" aria-label="Genesis phases 00 to 9.99">
+                  <button class="genesis-seq__dot genesis-seq__dot_state_active" type="button" data-genesis-dot="0" aria-pressed="true">00</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="1" aria-pressed="false">01</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="2" aria-pressed="false">02</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="3" aria-pressed="false">03</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="4" aria-pressed="false">04</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="5" aria-pressed="false">05</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="6" aria-pressed="false">06</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="7" aria-pressed="false">07</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="8" aria-pressed="false">08</button>
+                  <button class="genesis-seq__dot" type="button" data-genesis-dot="9" aria-pressed="false">09</button>
+                  <button class="genesis-seq__dot genesis-seq__dot_role_lilith" type="button" data-genesis-dot="10" aria-pressed="false">9.99</button>
+                </div>
+                <button class="genesis-seq__arrow" type="button" id="genesis-next" aria-label="Next phase">&rarr;</button>
+              </div>
+
+              <p class="genesis-seq__hint" data-i18n="act1.seq_hint">Scroll or click any phase (00–09 → 9.99) to trace assembly, overheat, and metric shift</p>
+            </div>
+          </div>
+
+          <div class="genesis-seq__steps">
+            <div class="genesis-frames" id="genesis-frames" role="group" aria-label="Isomorphism frame lens">
+              <span class="genesis-frames__label" data-i18n="act1.frames.label">FRAME LENS //</span>
+              <div class="genesis-frames__btns">
+                <button class="genesis-frames__btn genesis-frames__btn_state_active" type="button" data-frame-filter="all" data-i18n="act1.frames.all" aria-pressed="true">All Frames</button>
+                <button class="genesis-frames__btn genesis-frames__btn_frame_phys" type="button" data-frame-filter="phys" data-i18n="act1.frames.phys" aria-pressed="false">Physics &amp; Math</button>
+                <button class="genesis-frames__btn genesis-frames__btn_frame_eng" type="button" data-frame-filter="eng" data-i18n="act1.frames.eng" aria-pressed="false">Engineering</button>
+                <button class="genesis-frames__btn genesis-frames__btn_frame_mind" type="button" data-frame-filter="mind" data-i18n="act1.frames.mind" aria-pressed="false">AI &amp; Neurobiology</button>
+                <button class="genesis-frames__btn genesis-frames__btn_frame_trad" type="button" data-frame-filter="trad" data-i18n="act1.frames.trad" aria-pressed="false">Traditions</button>
+              </div>
+            </div>
+
+            <div class="genesis-seq__group-label" data-i18n="act1.group_void">00 // VOID</div>
+            <article class="genesis-step genesis-step_tone_void genesis-step_state_active" data-genesis-step="0" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.0.num">00 // VOID</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.0.title">And There Was Void...</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.0.text">...except void never exists. What looks like “nothing” is simply an unexcited metric: 16 implicit golden spirals φ in their ground state of rest, for which the observer has no coordinate system yet.</p>
+              <div class="genesis-iso" data-genesis-iso="0"></div>
+            </article>
+
+            <div class="genesis-seq__group-label" data-i18n="act1.group_build">01–06 // CONDUIT ASSEMBLY &amp; SOLITON (TAROT 1 → 6)</div>
+            <article class="genesis-step genesis-step_tone_gold" data-genesis-step="1" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.1.num">01 // SPARK · ACE</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.1.title">Ace: Sparks &amp; Condensation of the Horizon</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.1.text"></p>
+              <div class="genesis-iso" data-genesis-iso="1"></div>
+            </article>
+            <article class="genesis-step genesis-step_tone_gold" data-genesis-step="2" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.2.num">02 // HORIZON &amp; SPIRAL ARMS</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.2.title">Two: Causal Horizon &amp; Counter-Flows</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.2.text"></p>
+              <div class="genesis-iso" data-genesis-iso="2"></div>
+            </article>
+            <article class="genesis-step genesis-step_tone_gold" data-genesis-step="3" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.3.num">03 // TRIANGULATION · FOCUS</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.3.title">Three: Contact of Flows &amp; Birth of the Focus Ring</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.3.text"></p>
+              <div class="genesis-iso" data-genesis-iso="3"></div>
+            </article>
+            <article class="genesis-step genesis-step_tone_gold" data-genesis-step="4" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.4.num">04 // EQUILIBRIUM · FOCUS</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.4.title">Four: Isotropic Focus Membrane</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.4.text"></p>
+              <div class="genesis-iso" data-genesis-iso="4"></div>
+            </article>
+            <article class="genesis-step genesis-step_tone_heat" data-genesis-step="5" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.5.num">05 // CAVITY BREACH</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.5.title">Five: Spontaneous Symmetry Breaking</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.5.text"></p>
+              <div class="genesis-iso" data-genesis-iso="5"></div>
+            </article>
+            <article class="genesis-step genesis-step_tone_gold" data-genesis-step="6" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.6.num">06 // RESONATOR · SOLITON</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.6.title">Six: Axial Resonator (Soliton Transmitter)</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.6.text"></p>
+              <div class="genesis-iso" data-genesis-iso="6"></div>
+            </article>
+
+            <div class="genesis-seq__group-label" data-i18n="act1.group_limit">07 // CENTRIFUGE · OVERHEAT (THE LIMIT OF 7)</div>
+            <article class="genesis-step genesis-step_tone_heat" data-genesis-step="7" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.7.num">07 // STRESS LIMIT · PHASE SLIP</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.7.title">Seven: Soliton Saturation &amp; Phase Slip</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.7.text"></p>
+              <div class="genesis-iso" data-genesis-iso="7"></div>
+            </article>
+
+            <div class="genesis-seq__group-label" data-i18n="act1.group_overload">08–09 // BREATHER &amp; RIGID CONVERTER (+2)</div>
+            <article class="genesis-step genesis-step_tone_limit" data-genesis-step="8" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.8.num">08 // BREATHER · AUTOMATISM</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.8.title">Eight: Flow Automation &amp; Beat Interference</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.8.text"></p>
+              <div class="genesis-iso" data-genesis-iso="8"></div>
+            </article>
+            <article class="genesis-step genesis-step_tone_overload" data-genesis-step="9" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.9.num">09 // RIGID CONVERTER</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.9.title">Nine: Rigid Structure on the Brink of Bifurcation</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.9.text"></p>
+              <div class="genesis-iso" data-genesis-iso="9"></div>
+            </article>
+
+            <div class="genesis-seq__group-label genesis-seq__group-label_role_lilith" data-i18n="act1.group_lilith">9.99 | LILITH | 0 // ORTHOGONAL GAP (90°)</div>
+            <article class="genesis-step genesis-step_tone_qlipha" data-genesis-step="10" tabindex="0">
+              <span class="genesis-step__num" data-i18n="act1.steps.10.num">9.99 | LILITH | 0</span>
+              <h3 class="genesis-step__title" data-i18n="act1.steps.10.title">Orthogonal Gap: 90° Basis Rotation</h3>
+              <p class="genesis-step__text" data-i18n="act1.steps.10.text"></p>
+              <div class="genesis-iso" data-genesis-iso="10"></div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="genesis-footnote" aria-label="Note on the orthogonal gap 9.99 | LILITH | 0">
+          <span class="genesis-footnote__label" data-i18n="act1.footnote_label">NOTE // THE GAP 9.99 | LILITH | 0 (90°)</span>
+          <p class="genesis-footnote__text" data-i18n-html="act1.footnote_text">
+            True Lilith does not dwell inside Nine, nor does she dissolve into golden Six. She passes right through the gap <strong>9.99999 | LILITH | 0</strong> — between the limit of the locked shell and <strong>the next Zero stretched along an orthogonal 90° axis</strong>. That point cannot be drawn on a flat plane: the moment you trace a line around it, it becomes just another circle in the old dimension.
+          </p>
+        </aside>
+      </section>
+
+      <!-- ====================================================================
+           ACT II: KINETICS & MANIFESTATION (CARDS + VIDEO)
+           ==================================================================== -->
+      <section class="act-section" id="act-kinetics">
+        <header class="act-header">
+          <span class="act-header__index" data-i18n="act2.index">ACT II // KINETICS &amp; MANIFESTATION</span>
+          <h2 class="act-header__title" data-i18n="act2.title">Cardback Kinetics &amp; Manifestation</h2>
+          <p class="act-header__lead"><span data-i18n="act2.lead">Comparing phase rotations of the gold and shadow layers on cardbacks and in live animation.</span></p>
+        </header>
+
+        <section class="version-row version-row_cols_4">
+          <div class="version-row__col version-row__col_role_card">
+            <span class="version-row__badge">01 // CO-ROTATION</span>
+            <article class="card-item">
+              <div class="card-item__frame"></div>
+              <img class="card-item__sigil card-item__sigil_layer_shadow card-item__sigil_card_1-shadow" src="./assets/sigil_of_Lilith - Quantum - web.svg" alt="" aria-hidden="true" />
+              <img class="card-item__sigil card-item__sigil_layer_gold card-item__sigil_card_1-gold" src="./assets/sigil_of_Lilith - Quantum - web.svg" alt="Card 1 — co-rotation" />
+              <footer class="card-item__caption">SYNC // CLOCKWISE</footer>
+            </article>
+          </div>
+          <div class="version-row__col version-row__col_role_card">
+            <span class="version-row__badge">02 // COUNTER-POLARITY</span>
+            <article class="card-item">
+              <div class="card-item__frame"></div>
+              <img class="card-item__sigil card-item__sigil_layer_shadow card-item__sigil_card_2-shadow" src="./assets/sigil-v24.svg" alt="" aria-hidden="true" />
+              <img class="card-item__sigil card-item__sigil_layer_gold card-item__sigil_card_2-gold" src="./assets/sigil-v24.svg" alt="Card 2 — counter-polarity" />
+              <footer class="card-item__caption">OPPOSITE // POLARITY</footer>
+            </article>
+          </div>
+          <div class="version-row__col version-row__col_role_card">
+            <span class="version-row__badge">03 // PHASE SHIFT</span>
+            <article class="card-item">
+              <div class="card-item__frame"></div>
+              <img class="card-item__sigil card-item__sigil_layer_shadow card-item__sigil_card_3-shadow" src="./assets/sigil_of_Lilith - Quantum - web.svg" alt="" aria-hidden="true" />
+              <img class="card-item__sigil card-item__sigil_layer_gold card-item__sigil_card_3-gold" src="./assets/sigil_of_Lilith - Quantum - web.svg" alt="Card 3 — phase shift" />
+              <footer class="card-item__caption">SHIFT // UMBRA OFFSET</footer>
+            </article>
+          </div>
+          <div class="version-row__col version-row__col_role_video">
+            <span class="version-row__badge">04 // LILITH MANIFESTATION</span>
+            <div class="video-slot">
+              <div class="video-slot__frame"></div>
+              <video class="video-slot__media" src="./assets/LU_carbacks.webm" autoplay loop muted playsinline disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+          </div>
+        </section>
+
+        <section class="version-row version-row_cols_4">
+          <div class="version-row__col version-row__col_role_card">
+            <span class="version-row__badge">01 // CO-ROTATION (V5)</span>
+            <article class="card-item">
+              <div class="card-item__frame"></div>
+              <img class="card-item__sigil card-item__sigil_layer_shadow card-item__sigil_card_1-shadow" src="./assets/sigil-v5.svg" alt="" aria-hidden="true" />
+              <img class="card-item__sigil card-item__sigil_layer_gold card-item__sigil_card_1-gold" src="./assets/sigil-v5.svg" alt="Card V5" />
+              <footer class="card-item__caption">SYNC // V5</footer>
+            </article>
+          </div>
+          <div class="version-row__col version-row__col_role_card">
+            <span class="version-row__badge">02 // QUANTUM POLARITY</span>
+            <article class="card-item">
+              <div class="card-item__frame"></div>
+              <img class="card-item__sigil card-item__sigil_layer_shadow card-item__sigil_card_2-shadow" src="./assets/sigil_of_Lilith - Quantum.svg" alt="" aria-hidden="true" />
+              <img class="card-item__sigil card-item__sigil_layer_gold card-item__sigil_card_2-gold" src="./assets/sigil_of_Lilith - Quantum.svg" alt="Card Quantum" />
+              <footer class="card-item__caption">QUANTUM // POLARITY</footer>
+            </article>
+          </div>
+          <div class="version-row__col version-row__col_role_card">
+            <span class="version-row__badge">03 // QUANTUM SHIFT</span>
+            <article class="card-item">
+              <div class="card-item__frame"></div>
+              <img class="card-item__sigil card-item__sigil_layer_shadow card-item__sigil_card_3-shadow" src="./assets/sigil_of_Lilith - Quantum.svg" alt="" aria-hidden="true" />
+              <img class="card-item__sigil card-item__sigil_layer_gold card-item__sigil_card_3-gold" src="./assets/sigil_of_Lilith - Quantum.svg" alt="Card Quantum with shadow offset" />
+              <footer class="card-item__caption">QUANTUM // UMBRA</footer>
+            </article>
+          </div>
+          <div class="version-row__col version-row__col_role_video">
+            <span class="version-row__badge">04 // LILITH MANIFESTATION</span>
+            <div class="video-slot">
+              <div class="video-slot__frame"></div>
+              <video class="video-slot__media" src="./assets/LU_carbacks.webm" autoplay loop muted playsinline disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ====================================================================
+           ACT III: LABORATORY OF OPTICS, METRICS & COHERENCE
+           ==================================================================== -->
+      <section class="act-section act-section_theme_lab" id="act-lab">
+        <header class="act-header">
+          <span class="act-header__index" data-i18n="act3.index">ACT III // INTERACTIVE LAB</span>
+          <h2 class="act-header__title" data-i18n="act3.title">Laboratory of Optics, Metrics &amp; Coherence</h2>
+          <p class="act-header__lead"><span data-i18n="act3.lead">All vector, optical, and GPU experiments in a single canvas. Select a mode below and interact with your cursor.</span></p>
+        </header>
+
+        <div class="sigil-lab" id="sigil-lab">
+          <div class="sigil-lab__stage sigil-lab__stage_mode_quantum" id="lab-stage">
+            <svg class="sigil-lab__svg" id="lab-svg" viewBox="0 0 529.17 529.17" xmlns="http://www.w3.org/2000/svg">
+              <title>Sigil of Lilith Quantum — Interactive Lab</title>
+              <defs>
+                <filter id="lab-quantum-refraction" x="-20%" y="-20%" width="140%" height="140%">
+                  <feTurbulence id="lab-turb" type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="2" seed="7" result="noise" />
+                  <feDisplacementMap id="lab-disp" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G" result="displaced" />
+                  <feOffset id="lab-aber" in="displaced" dx="0" dy="0" result="r-shift" />
+                  <feBlend in="displaced" in2="r-shift" mode="screen" />
+                </filter>
+              </defs>
+              <g id="lab-filter-root">
+                <g id="lab-silver-host" class="sigil-lab__silver-host"></g>
+                <g id="lab-g1">
+                  <g id="lab-vortex-core" class="sigil-lab__layer-vortex">
+                    <path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" fill="#e0a952" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" fill="#e0a952" />
+                    <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                  </g>
+                  <circle id="lab-circle-yod" cx="264.58" cy="264.58" r="63.88" fill="none" stroke="#e0a952" stroke-width="10.666" />
+                  <g id="lab-lamed-lines" class="sigil-lab__layer-lamed">
+                    <path id="lab-lamed-dn" class="lab-lamed-curve" transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" fill="#e0a952" />
+                    <path id="lab-lamed-up" class="lab-lamed-curve" transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" fill="#e0a952" />
+                    <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                  </g>
+                  <circle id="lab-circle-out" cx="264.58" cy="264.58" r="167.25" fill="none" stroke="#e0a952" stroke-width="4.7675" />
+                  <g id="lab-sparks" class="sigil-lab__layer-sparks">
+                    <circle cx="264.58" cy="264.58" r="264.58" fill="none" />
+                    <path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" fill="#e0a952" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" fill="#e0a952" />
+                  </g>
+                </g>
+              </g>
+            </svg>
+            <canvas class="sigil-lab__canvas" id="lab-gl-canvas" aria-hidden="true"></canvas>
+          </div>
+
+          <aside class="lab-telemetry" id="lab-telemetry" aria-live="polite" aria-label="Relativistic effective mass telemetry">
+            <div class="lab-telemetry__header">
+              <span class="lab-telemetry__title">METRIC // TELEMETRY</span>
+              <span class="lab-telemetry__phase" id="tel-phase">COHERENT</span>
+            </div>
+            <div class="lab-telemetry__grid">
+              <div class="lab-telemetry__row">
+                <span class="lab-telemetry__label" data-i18n="act3.tel_energy">Energy (E)</span>
+                <span class="lab-telemetry__value" id="tel-energy">0.000</span>
+              </div>
+              <div class="lab-telemetry__row">
+                <span class="lab-telemetry__label" data-i18n="act3.tel_momentum">Momentum (p)</span>
+                <span class="lab-telemetry__value lab-telemetry__value_accent_silver" id="tel-momentum">0.000</span>
+              </div>
+              <div class="lab-telemetry__row lab-telemetry__row_role_mass">
+                <span class="lab-telemetry__label" data-i18n-html="act3.tel_mass">Mass (m<sub>eff</sub>)</span>
+                <span class="lab-telemetry__value lab-telemetry__value_accent_gold" id="tel-mass">0.000</span>
+              </div>
+            </div>
+            <div class="lab-telemetry__meter">
+              <div class="lab-telemetry__meter-head">
+                <span class="lab-telemetry__meter-label" data-i18n="act3.tel_lock">Mass Lock (mc²/E)</span>
+                <span class="lab-telemetry__meter-pct" id="tel-lock">0%</span>
+              </div>
+              <div class="lab-telemetry__bar"><div class="lab-telemetry__fill" id="tel-bar"></div></div>
+            </div>
+            <div class="lab-telemetry__formula">m = &radic;(E&sup2; &minus; (pc)&sup2;) / c&sup2; &middot; c = &phi; (1.618)</div>
+          </aside>
+
+          <div class="sigil-lab__controls" role="tablist" aria-label="Laboratory modes">
+            <button class="sigil-lab__btn sigil-lab__btn_state_active" type="button" data-mode="quantum" data-desc="">01 // Quantum Spin</button>
+            <button class="sigil-lab__btn" type="button" data-mode="bifurcation" data-desc="">02 // Bifurcation Twitch</button>
+            <button class="sigil-lab__btn" type="button" data-mode="iris" data-desc="">03 // Tunnel Optics</button>
+            <button class="sigil-lab__btn" type="button" data-mode="mirror" data-desc="">04 // Chiral Mirror</button>
+            <button class="sigil-lab__btn" type="button" data-mode="observer" data-desc="">05 // Elastic Observer</button>
+            <button class="sigil-lab__btn" type="button" data-mode="parallax" data-desc="">06 // 3D Parallax</button>
+            <button class="sigil-lab__btn" type="button" data-mode="ripple" data-desc="">07 // Plasma Ripple</button>
+            <button class="sigil-lab__btn" type="button" data-mode="glsl" data-desc="">08 // Pure GLSL Field</button>
+          </div>
+          <p class="sigil-lab__status" id="lab-status">01 // Quantum Spin — spinor rotation in &phi; = 1.618 ratio with soft Yod (י) breathing. Hover for tunnel focus.</p>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ACT IV: TREE OF SEPHIROT -> QLIPHOTH (SIGILS AS FLOW NODES)
+           ==================================================================== -->
+      <section class="act-section act-section_theme_tree" id="act-tree">
+        <header class="act-header">
+          <span class="act-header__index" data-i18n="act5.index">ACT IV // TREE OF SEPHIROT &rarr; QLIPHOTH</span>
+          <h2 class="act-header__title" data-i18n="act5.title">Tree of Light &amp; Shell</h2>
+          <p class="act-header__lead" data-i18n="act5.lead">
+            Every node of the Tree is a living sigil. While light flows freely, it is a golden Sephira. Click or hold any node to stall the beam: first a single sigil encapsulates, then contagion spreads along its links, and upon overflow the entire Tree collapses into Qliphoth.
+          </p>
+        </header>
+
+        <div class="sephirot-tree" id="sephirot-tree">
+          <div class="sephirot-tree__layout">
+            <aside class="sephirot-tree__wing" aria-hidden="true">
+              <div class="sephirot-tree__wing-frame"></div>
+              <video class="sephirot-tree__wing-media" src="./assets/LU_carbacks.webm" autoplay loop muted playsinline disablePictureInPicture controlsList="nodownload"></video>
+            </aside>
+
+            <div class="sephirot-tree__canvas-wrap sephirot-tree__canvas-wrap_state_sephirot" id="tree-wrap">
+              <div class="sephirot-tree__topbar">
+                <span class="sephirot-tree__status-pill" id="tree-status-pill">SEPHIROT // CONDUCTIVE</span>
+                <span class="sephirot-tree__counter" id="tree-infected-count">QLIPHOTH: 0 / 10</span>
+              </div>
+
+              <svg class="sephirot-tree__svg" id="tree-svg" viewBox="0 0 600 840" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Tree of Sephirot and Qliphoth made of 10 sigils">
+                <defs>
+                  <g id="tree-sigil-outer"><circle cx="0" cy="0" r="167.25" fill="none" stroke="currentColor" stroke-width="5.5" /></g>
+                  <g id="tree-sigil-spin">
+                    <g transform="translate(-264.58 -264.58)" fill="currentColor" stroke="none">
+                      <path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" />
+                      <path transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" /><path transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" />
+                      <path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" />
+                    </g>
+                  </g>
+                  <radialGradient id="lilith-halo-gold" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#f6cf7c" stop-opacity="0.42" />
+                    <stop offset="45%" stop-color="#e0a952" stop-opacity="0.18" />
+                    <stop offset="78%" stop-color="#e0a952" stop-opacity="0.05" />
+                    <stop offset="100%" stop-color="#e0a952" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient id="lilith-halo-void" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#0a0612" stop-opacity="0.92" />
+                    <stop offset="42%" stop-color="#7c2ae8" stop-opacity="0.38" />
+                    <stop offset="72%" stop-color="#a848ff" stop-opacity="0.14" />
+                    <stop offset="100%" stop-color="#a848ff" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+
+                <g class="sephirot-tree__tiers" aria-hidden="true">
+                  <rect class="sephirot-tree__tier-band" data-tier-band="1" x="64" y="34" width="472" height="200" rx="22" />
+                  <rect class="sephirot-tree__tier-band" data-tier-band="2" x="64" y="256" width="472" height="206" rx="22" />
+                  <rect class="sephirot-tree__tier-band" data-tier-band="3" x="64" y="484" width="472" height="202" rx="22" />
+                  <rect class="sephirot-tree__tier-band" data-tier-band="4" x="190" y="706" width="220" height="104" rx="22" />
+                </g>
+
+                <g class="sephirot-tree__edges" id="tree-edges"></g>
+                <g class="tree-daat" id="tree-daat" transform="translate(300 245)">
+                  <circle class="tree-daat__ring" r="24" />
+                  <text class="tree-daat__label" id="tree-daat-label" y="4" data-i18n="act5.daat">DA'AT</text>
+                </g>
+                <g class="sephirot-tree__nodes" id="tree-nodes"></g>
+              </svg>
+
+              <p class="sephirot-tree__hint" data-i18n="act5.hint">
+                Hover — golden pulse · 1st click — inspect Sephira · 2nd click / hold — encapsulate into Qlipha · 3rd click — spread along links
+              </p>
+            </div>
+
+            <div class="sephirot-tree__panel">
+              <div class="tree-inspector" id="tree-inspector">
+                <div class="tree-inspector__head">
+                  <span class="tree-inspector__tier" id="tree-node-tier">SUPERNAL TRIAD // TIER I</span>
+                  <span class="tree-inspector__state" id="tree-node-state">SEPHIRA</span>
+                </div>
+                <h3 class="tree-inspector__title" id="tree-node-name">Keter · כתר — Crown</h3>
+                <p class="tree-inspector__desc" id="tree-node-desc">
+                  Point of beam entry. A transparent Yod (י) pupil lets the primary impulse descend without distortion. Click or hold any sigil on the left to lock light into a shell.
+                </p>
+
+                <div class="tree-inspector__meter">
+                  <div class="tree-inspector__meter-head">
+                    <span class="tree-inspector__meter-label" data-i18n="act5.meterCollapse">Tree Collapse Index</span>
+                    <span class="tree-inspector__meter-pct" id="tree-collapse-pct">0%</span>
+                  </div>
+                  <div class="tree-inspector__bar"><div class="tree-inspector__fill" id="tree-collapse-bar"></div></div>
+                </div>
+
+                <div class="tree-inspector__meter tree-inspector__meter_role_breather">
+                  <div class="tree-inspector__meter-head">
+                    <span class="tree-inspector__meter-label" data-i18n="act5.meterBreather">Breather Magnitude (energy siphon)</span>
+                    <span class="tree-inspector__meter-pct tree-inspector__meter-pct_role_breather">
+                      <span id="tree-breather-mag">M 0.00</span>
+                      <span class="tree-inspector__drain" id="tree-breather-drain">&minus;0.00 E/s</span>
+                    </span>
+                  </div>
+                  <div class="tree-inspector__bar"><div class="tree-inspector__fill tree-inspector__fill_role_breather" id="tree-breather-bar"></div></div>
+                </div>
+              </div>
+
+              <div class="tree-stages">
+                <article class="tree-stage-card" data-tree-stage="1">
+                  <span class="tree-stage-card__index" data-i18n="act5.s1_index">STAGE I // SIGIL ENCAPSULATION</span>
+                  <h4 class="tree-stage-card__title" data-i18n="act5.s1_title">Stagnation &amp; Encapsulation</h4>
+                  <p class="tree-stage-card__text" data-i18n-html="act5.s1_text">The golden conduit loses fluidity. The Yod (י) ring hardens, spin reverses into <strong>silver and shadow</strong> — the node becomes a local Qlipha.</p>
+                </article>
+                <article class="tree-stage-card" data-tree-stage="2">
+                  <span class="tree-stage-card__index" data-i18n="act5.s2_index">STAGE II // NETWORK CONTAGION</span>
+                  <h4 class="tree-stage-card__title" data-i18n="act5.s2_title">Spread Along Linked Channels</h4>
+                  <p class="tree-stage-card__text" data-i18n-html="act5.s2_text">Repeated holding breaches all direct channels — up, down, and diagonally. Contagion seizes adjacent sigils, severing light conductivity across the graph.</p>
+                </article>
+                <article class="tree-stage-card" data-tree-stage="3">
+                  <span class="tree-stage-card__index" data-i18n="act5.s3_index">STAGE III // TREE COLLAPSE</span>
+                  <h4 class="tree-stage-card__title" data-i18n="act5.s3_title">Total Qliphoth</h4>
+                  <p class="tree-stage-card__text" data-i18n-html="act5.s3_text">Overflow triggers a cascade across all 10 nodes. Light gives way to a spasmodic pulsation of <strong>violet and silver</strong> — the entire network descends to Lilith.</p>
+                </article>
+              </div>
+
+              <div class="sephirot-tree__actions">
+                <button class="action-btn action-btn_theme_gold" type="button" id="tree-btn-release" data-i18n="act5.btnRelease">Release Light (Sephirot)</button>
+                <button class="action-btn action-btn_theme_ghost" type="button" id="tree-btn-collapse" data-i18n="act5.btnCollapse">Force Collapse</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           HORIZON: ECOSYSTEM IN DEVELOPMENT (9:16 PORTRAIT TRIPTYCH)
+           ==================================================================== -->
+      <section class="act-section act-section_theme_horizon" id="act-horizon">
+        <div class="horizon-triptych">
+          <header class="horizon-triptych__header">
+            <span class="horizon-triptych__index" data-i18n="horizon.index">HORIZON // ECOSYSTEM IN DEVELOPMENT</span>
+            <h2 class="horizon-triptych__title" data-i18n="horizon.title">Further Expansion of the Contour</h2>
+          </header>
+
+          <div class="horizon-triptych__cards">
+            <!-- Card 1: LILITH QUANTUM // Full Lab -->
+            <article class="horizon-card">
+              <div class="horizon-card__frame" aria-hidden="true"></div>
+              <video class="horizon-card__media" src="./assets/soon_Lilith_lab.mp4" autoplay loop muted playsinline disablePictureInPicture controlsList="nodownload"></video>
+              <div class="horizon-card__top">
+                <span class="horizon-card__status" data-i18n="horizon.status">IN DEVELOPMENT</span>
+                <h3 class="horizon-card__title">LILITH QUANTUM // Full Lab</h3>
+              </div>
+              <div class="horizon-card__bottom">
+                <p class="horizon-card__desc" data-i18n="horizon.c1_desc">Full version of the interactive laboratory, extended telemetry, and the complete Tree Codex.</p>
+                <blockquote class="horizon-card__quote">
+                  <span data-i18n="horizon.c1_quote">“God does not play dice”</span>
+                  <span class="horizon-card__author" data-i18n="horizon.c1_author">— ALBERT EINSTEIN</span>
+                </blockquote>
+              </div>
+            </article>
+
+            <!-- Card 2: LILITH UMBRA // BlackMoonTarot StoryTeller -->
+            <article class="horizon-card">
+              <div class="horizon-card__frame" aria-hidden="true"></div>
+              <video class="horizon-card__media" src="./assets/soon_b;ackmoontarot.mp4" autoplay loop muted playsinline disablePictureInPicture controlsList="nodownload"></video>
+              <div class="horizon-card__top">
+                <span class="horizon-card__status" data-i18n="horizon.status">IN DEVELOPMENT</span>
+                <h3 class="horizon-card__title">LILITH UMBRA // BlackMoonTarot StoryTeller</h3>
+              </div>
+              <div class="horizon-card__bottom">
+                <p class="horizon-card__desc" data-i18n="horizon.c2_desc">Interactive system for spread architecture and tarot readers built on slot optics.</p>
+                <blockquote class="horizon-card__quote" data-i18n="horizon.c2_quote">
+                  “God Today, Here and Now, looking at Himself Yesterday, creates Himself Tomorrow”
+                </blockquote>
+              </div>
+            </article>
+
+            <!-- Card 3: LILITH-AI -->
+            <article class="horizon-card">
+              <div class="horizon-card__frame" aria-hidden="true"></div>
+              <video class="horizon-card__media" src="./assets/soon_LILITH-AI.mp4" autoplay loop muted playsinline disablePictureInPicture controlsList="nodownload"></video>
+              <div class="horizon-card__top">
+                <span class="horizon-card__status" data-i18n="horizon.status">IN DEVELOPMENT</span>
+                <h3 class="horizon-card__title">LILITH-AI</h3>
+              </div>
+              <div class="horizon-card__bottom">
+                <p class="horizon-card__desc" data-i18n="horizon.c3_desc">Architecture of honest inference and conductivity auditing for semantic circuits.</p>
+                <blockquote class="horizon-card__quote" data-i18n="horizon.c3_quote">
+                  “Here is the place of Her who watches over God dreaming of Himself”
+                </blockquote>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ACT V: ARTIFACT & CC0 PUBLIC DOMAIN LICENSE
+           ==================================================================== -->
+      <section class="act-section act-section_theme_artifact" id="act-artifact">
+        <div class="artifact-box">
+          <div class="artifact-box__visual">
+            <img class="artifact-box__sigil" src="./assets/sigil_of_Lilith - Quantum - web.svg" alt="Final vector artifact Sigil of Lilith Quantum" />
+          </div>
+
+          <div class="artifact-box__info">
+            <span class="act-header__index" data-i18n="act6.index">ACT V // PUBLIC ARTIFACT · CC0 1.0</span>
+            <h2 class="artifact-box__title" data-i18n="act6.title">Give &amp; Receive — Free Sign</h2>
+            <p class="artifact-box__text" data-i18n-html="act6.text">
+              This sigil was created as part of the archetype <strong>Lilith Umbra — The Mother of Decoherence</strong>. Sephira and Qlipha, Wave and Shell, Fluidity and Rigidity, Threshold and Bifurcation, Quantum and Leap, Temptation and Rupture — everyone will see their own reflection, their own metric in it. It is dedicated to the public domain under <strong>CC0 1.0</strong>: take the vector, spin it in 3D scenes, shaders, fan art, and any creative experiments freely, without mandatory attribution or legal friction.
+            </p>
+
+            <dl class="artifact-specs">
+              <div class="artifact-specs__item">
+                <dt class="artifact-specs__term" data-i18n="act6.spec1Term">Geometry</dt>
+                <dd class="artifact-specs__value" data-i18n="act6.spec1Val">16 spirals · φ = 1.618</dd>
+              </div>
+              <div class="artifact-specs__item">
+                <dt class="artifact-specs__term" data-i18n="act6.spec2Term">Symmetry</dt>
+                <dd class="artifact-specs__value" data-i18n="act6.spec2Val">Spinor 720° · Lamed (ל) / Yod (י) / Tav (ת)</dd>
+              </div>
+              <div class="artifact-specs__item">
+                <dt class="artifact-specs__term" data-i18n="act6.spec3Term">License</dt>
+                <dd class="artifact-specs__value" data-i18n="act6.spec3Val">CC0 1.0 Public Domain</dd>
+              </div>
+            </dl>
+
+            <div class="artifact-box__actions">
+              <a class="action-btn action-btn_theme_gold" href="./assets/sigil_of_Lilith - Quantum - web.svg" download="sigil_of_Lilith_Quantum.svg" data-i18n="act6.btnDownload">Download SVG (CC0)</a>
+              <a class="action-btn action-btn_theme_gold" href="./assets/sigil_of_Lilith - Quantum.png" download="sigil_of_Lilith_Quantum.png" data-i18n="act6.btnDownloadPng">Download PNG (CC0)</a>
+              <a class="action-btn action-btn_theme_ghost" href="https://www.artstation.com/artwork/b0B66r" target="_blank" rel="noopener noreferrer" data-i18n="act6.btnArtstation">Character on ArtStation</a>
+              <a class="action-btn action-btn_theme_ghost action-btn_tone_silver-subtle" href="#boosty" data-i18n="act6.btnBoosty">Boosty</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p class="page-footer__note">SIGIL OF LILITH QUANTUM // 3DDxyz &middot; CC0 1.0 &middot; 2026</p>
+    </footer>
+
+    <!-- ======================================================================
+         HIDDEN SVG BLUEPRINT FOR HERO SHADER (extracted once into Path2D)
+         ====================================================================== -->
+    <svg class="visually-hidden" id="hero-svg-source" viewBox="0 0 529.17 529.17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g id="hero-vortex"><path d="m262.66 291.44s6.2818-2.1314 9.805-5.1011c4.4504-3.7511 7.4145-9.1238 8.0365-14.894 0.49473-4.5882-0.58376-9.8009-3.7818-13.128-3.4-3.5371-7.4322-6.2959-13.851-4.9388-0.25037 0.0529-2.2986 0.93665-3.6815 2.086-0.99851 0.99561-1.8639 1.9986-2.5507 3.2527-0.66087 2.077-0.78338 2.9654-0.33655 5.1482 0.40731-0.992 0.6439-1.461 1.1725-2.1427 0.33366-1.5376 0.69648-2.9771 2.7648-4.7907 2.7762-2.0248 6.1197-1.5669 6.1197-1.5669s4.8534 0.22877 7.509 4.2201c3.2605 4.9002 3.2437 7.9606 3.0035 10.497-0.42434 4.4843-3.3136 8.7739-6.7206 11.72-6.5812 5.6911-16.568 4.7132-16.568 4.7132z" /><path d="m266.55 237.43s-6.2818 2.1314-9.805 5.1011c-4.4504 3.7511-7.4145 9.1238-8.0365 14.894-0.49473 4.5882 0.58376 9.8009 3.7818 13.128 3.4 3.5371 7.4322 6.2959 13.851 4.9388 0.25037-0.0529 2.2986-0.93665 3.6815-2.086 0.99851-0.99561 1.8639-1.9986 2.5507-3.2527 0.66087-2.077 0.78338-2.9654 0.33655-5.1482-0.40731 0.992-0.6439 1.461-1.1725 2.1427-0.33366 1.5376-0.69648 2.9771-2.7648 4.7907-2.7762 2.0248-6.1197 1.5669-6.1197 1.5669s-4.8534-0.22877-7.509-4.2201c-3.2605-4.9002-3.2437-7.9606-3.0035-10.497 0.42434-4.4843 3.3136-8.7739 6.7206-11.72 6.5812-5.6911 16.568-4.7132 16.568-4.7132z" /></g>
+      <g id="hero-lamed"><path transform="matrix(-.010261 -.72535 -.70727 .010005 625.39 615.96)" d="m443.98 586.24c-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 27.551-4.3026 37.855-12.558-44.655 8.7792-64.319-1.1824-77.162-4.2034z" /><path transform="matrix(.010261 .72535 .70727 -.010005 -96.218 -86.792)" d="m480.73 593.68c-11.372 0.689-23.912-4.4207-36.755-7.4417-25.947-6.1034-50.577-22.085-67.969-45.52-9.6256-12.971-16.485-27.443-20.757-42.692-0.70491-2.5164-1.3358-5.0407-1.896-7.5693-3.2071-14.475-4.4566-30.475-3.1808-47.941 2.1484-30.374 10.842-55.638 22.445-76.539 12.342-22.233 28.109-39.751 43.101-53.067 4.1127-3.6531 8.1936-7.0135 12.165-10.089 11.589-8.9736 22.934-16.225 33.056-21.987 6.9532-3.9578 12.919-6.9772 17.13-9.0286 2.4942-1.2149 4.6273-2.213 6.1105-2.9002 1.7278-0.80057 3.723-1.7089 4.0769-1.8693-0.79111 0.0499-2.1829 0.20159-4.4695 0.69205-1.6768 0.35966-3.8769 0.91133-6.6305 1.7422-4.6193 1.3938-10.903 3.609-18.447 6.9208-10.823 4.7515-23.166 11.293-35.654 19.77-4.298 2.9176-8.7415 6.1321-13.246 9.663-16.362 12.825-34.176 30.33-48.472 53.542-13.489 21.902-23.91 49.004-26.771 81.916-1.6037 18.919-0.4082 36.51 3.1182 52.625 0.61522 2.8114 1.3098 5.6233 2.088 8.4313 4.719 17.027 12.364 33.336 23.22 48.019 19.577 26.478 47.543 44.714 77.402 51.446 14.812 3.3394 29.42 3.6767 42.887 1.1968 14.741-2.7144 28.318-5.9331 38.622-14.189-19.356 6.813-28.76 4.4707-41.174 4.8688z" /></g>
+      <g id="hero-sparks"><path d="m164.32 478.7c-43.085-38.038-66.494-88.954-75.301-138.57-0.11324-0.74009-1.679-8.991-1.865-10.037 1.9754 1.7108 4.4567 5.3924 5.6548 6.3506 16.863 82.714 40.199 109.52 79.25 148.56 1.1834 1.7867-6.032-4.398-7.739-6.3025z" /><path d="m364.84 50.464c43.085 38.038 66.494 88.954 75.301 138.57 0.11324 0.74009 1.679 8.991 1.865 10.037-1.9754-1.7108-4.4567-5.3924-5.6548-6.3506-16.863-82.714-40.199-109.52-79.25-148.56-1.1834-1.7867 6.032 4.398 7.739 6.3025z" /></g>
+    </svg>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/genesis-engine.js"></script>
+    <script src="./js/hero-shader.js"></script>
+    <script src="./js/lab-engine.js"></script>
+    <script src="./js/sephirot-tree.js"></script>
+  </body>
+</html>
